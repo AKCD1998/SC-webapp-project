@@ -1,0 +1,64 @@
+body {
+  font-family: 'kanit', sans-serif;
+  background-color: rgb(12, 12, 96);
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  background-color: rgb(39, 94, 177);
+  border-radius: 20px;
+  justify-content: center;
+  min-width: 1450px;
+}
+.option-container {
+  display: flex;
+  justify-content: space-evenly;
+  margin: 50px;
+  height: 100px;
+  gap: 50px;
+  color: white;
+  
+
+}
+
+.option-container .subContainer1,
+.option-container .subContainer2,
+.option-container .subContainer3,
+.option-container .subContainer4 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  
+
+  min-height: 80px;
+  min-width: 300px;
+
+  border: 20px solid rgb(39, 94, 177);
+  background-color: rgb(39, 94, 177);
+  font-size: 15px;
+  border-radius: 10px;
+  padding: 5px 170px;
+}
+.option-button1,
+.option-button2,
+.option-button3,
+.option-button4 {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(218, 227, 44);
+  color: black;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.option-button1:hover,
+.option-button2:hover,
+.option-button3:hover,
+.option-button4:hover {
+  background-color: rgb(198, 207, 24);
+}
